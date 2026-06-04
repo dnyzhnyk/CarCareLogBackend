@@ -1,0 +1,11 @@
+[
+  { "name": "Refueling & Energy" },
+  { "name": "Engine Maintenance" },
+  { "name": "Transmission" },
+  { "name": "Brakes & Chassis" },
+  { "name": "Comfort & Body" },
+  { "name": "Bicycle Specific" },
+  { "name": "EV Specific" },
+  { "name": "Cooling & Fluids" },
+  { "name": "Documents & Admin" }
+]
